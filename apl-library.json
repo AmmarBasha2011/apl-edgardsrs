@@ -1,20 +1,20 @@
 {
-  "name": "edgardsrs",
-  "package": "edgardsrs",
-  "version": "1.0.0",
-  "title": "مكتبة edgardsrs — مكتبة edgardsrs للغة APL للغة APL",
-  "description": "مكتبة edgardsrs للغة APL. كلمات عربية للغة APL تلف حزمة edgardsrs.",
-  "entry": "edgardsrs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "edgardsrs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "edgardsrs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-edgardsrs"
+ "name": "edgardsrs",
+ "package": "edgardsrs",
+ "version": "1.0.0",
+ "title": "مكتبة edgardsrs للغة APL",
+ "description": "مكتبة edgardsrs للغة APL. كلمات عربية للغة APL تلف حزمة edgardsrs.",
+ "entry": "edgardsrs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "edgardsrs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "edgardsrs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-edgardsrs"
 }
