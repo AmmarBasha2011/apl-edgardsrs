@@ -3,7 +3,7 @@
  "package": "edgardsrs",
  "version": "1.0.0",
  "title": "مكتبة edgardsrs للغة APL",
- "description": "مكتبة edgardsrs للغة APL. كلمات عربية للغة APL تلف حزمة edgardsrs.",
+ "description": "تنظيف ملفات SEC EDGAR بأسماء عربية: معالجة HTML وإزالة النص المشوّش.",
  "entry": "edgardsrs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
